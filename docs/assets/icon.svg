@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" role="img" aria-label="HukuLog app icon">
+  <rect width="108" height="108" fill="#6EC1F2"/>
+  <g transform="translate(21 19) scale(0.66)">
+    <path d="M50 22 C67 22 79 44 79 61 C79 78 66 90 50 90 C34 90 21 78 21 61 C21 44 33 22 50 22 Z" fill="#FFF4DC" stroke="#0B2540" stroke-width="3"/>
+    <circle cx="42" cy="24" r="6" fill="#B84A30"/>
+    <circle cx="50.5" cy="18.5" r="7" fill="#B84A30"/>
+    <circle cx="59" cy="24" r="6" fill="#B84A30"/>
+    <path d="M74 43 L88 49 L74 55 Z" fill="#F2B33D" stroke="#0B2540" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M71 57 C75 57 76 63 73 67 C70 63 68 57 71 57 Z" fill="#B84A30"/>
+    <circle cx="61" cy="44" r="3.4" fill="#0B2540"/>
+    <g stroke="#0B2540" stroke-width="4" stroke-linecap="round">
+      <line x1="33" y1="63" x2="67" y2="63"/>
+      <line x1="33" y1="71.5" x2="67" y2="71.5"/>
+      <line x1="37" y1="80" x2="55" y2="80"/>
+    </g>
+  </g>
+</svg>
